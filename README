@@ -1,3 +1,9 @@
+# Team project for a Java compiler for MinCaml
+
+MinCaml is a small functional language, and the compiler turns source code into ARM assembly. It goes through lexing and parsing, type inference, optimisations, closure conversion, register allocation and code generation, and was built in increments over four weeks.
+
+I was responsible for testing the compiler. The tests cover syntax (valid and invalid programs), type checking and code generation, where each program is compiled, run on an ARM emulator (qemu-arm) and its output compared with the expected result. Scripts also check the command-line options, make test runs everything, and code had to be tested and reviewed before merging. The project ended with 65+ tests covering features from basic arithmetic to closures, arrays and tuples.
+
 ## Build
 
 ```bash
