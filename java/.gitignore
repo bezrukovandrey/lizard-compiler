@@ -1,0 +1,17 @@
+bin/
+*.class
+
+target/
+jflex/target/
+
+.DS_Store
+
+*.jar
+*.zip
+*.tar.gz
+
+.idea/
+*.iml
+.vscode/
+.idea/
+.DS_Store

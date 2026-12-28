@@ -1,0 +1,1 @@
+if false else print_int 20

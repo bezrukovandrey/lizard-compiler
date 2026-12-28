@@ -1,0 +1,3 @@
+#!/bin/bash
+DIR="$(cd "$(dirname "$0")" && pwd)"
+java -cp "$DIR/java-cup-11b-runtime.jar:$DIR/picocli-4.7.5.jar:$DIR/bin" mincaml.Main "$@"

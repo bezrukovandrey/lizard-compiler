@@ -1,0 +1,1 @@
+if 8 <= 8 then print_int 2 else print_int 1

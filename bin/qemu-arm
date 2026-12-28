@@ -1,0 +1,6 @@
+#!/bin/bash
+
+BINARY=$(cd "$(dirname "$1")" && pwd)/$(basename "$1")
+DIR=$(dirname "$BINARY")
+
+docker run --rm -v "$DIR:$DIR" -w "$DIR" multiarch/qemu-user-static:arm qemu-arm-static "$BINARY" "${@:2}"

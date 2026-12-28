@@ -1,0 +1,1 @@
+if (8 = 4 + 4) then print_int 20

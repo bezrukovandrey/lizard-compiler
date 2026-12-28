@@ -1,0 +1,39 @@
+## Build
+
+```bash
+make        # Build compiler
+make test   # Run all tests
+make clean  # Clean
+```
+
+## Usage
+
+```bash
+./mincamlc program.ml           # Compile to ARM assembly (stdout)
+./mincamlc program.ml -o out.s  # Compile to file
+./mincamlc -p program.ml        # Parse only
+./mincamlc -t program.ml        # Typecheck only
+./mincamlc -asml program.ml     # Output ASML
+```
+
+## Quick Start with ARM Emulator (Ubuntu)
+```bash
+./scripts/initial_setup_ubuntu.sh                                       # install toolchain
+cd ARM                                                                  # go to sandbox directory
+./quick-start.sh ../tests/gencode/external_func_calls/print_sum.ml      # run sandbox script
+ls results                                                              # check all the artifacts produced
+```
+
+## Supported Features
+
+- Arithmetic operations: `+` `-`
+- Function calls including `print_int`
+- Let expressions
+- Nested expressions
+
+## Tests
+
+Tests are organized by category:
+- `tests/syntax/` - Parser tests
+- `tests/typechecking/` - Type checker tests
+- `tests/gencode/` - Code generation tests (requires ARM toolchain + Docker)

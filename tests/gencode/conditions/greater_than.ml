@@ -1,0 +1,1 @@
+if 6 > -2 then print_int 6 else print_int 2

@@ -1,0 +1,16 @@
+package mincaml.frontend;
+
+public class Var extends Exp {
+    public final Id id;
+
+    public Var(Id id) {
+        this.id = id;
+    }
+
+    public <E> E accept(ObjVisitor<E> v) {
+        return v.visit(this);
+    }
+    void accept(Visitor v) {
+        v.visit(this);
+    }
+}
